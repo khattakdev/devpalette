@@ -1,0 +1,8 @@
+.vscode/**
+.github/**
+palettes/**
+scripts/**
+node_modules/**
+eslint.config.js
+.gitignore
+*.vsix

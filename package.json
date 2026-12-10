@@ -1,0 +1,158 @@
+{
+  "name": "devpalette",
+  "displayName": "DevPalette",
+  "description": "Color themes inspired by popular developer tools. One install, every theme.",
+  "version": "0.1.0",
+  "publisher": "khattakdev",
+  "author": "Arsalan Khattak",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khattakdev/devpalette"
+  },
+  "bugs": {
+    "url": "https://github.com/khattakdev/devpalette/issues"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark theme",
+    "light theme",
+    "theme pack"
+  ],
+  "galleryBanner": {
+    "color": "#0B0907",
+    "theme": "dark"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "lint": "eslint . --max-warnings 0",
+    "package": "npm run build && vsce package"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@vscode/vsce": "^3.6.0",
+    "eslint": "^10.1.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "Blurple Night",
+        "label": "Blurple Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blurple-night-color-theme.json"
+      },
+      {
+        "id": "Bun Bakery",
+        "label": "Bun Bakery",
+        "uiTheme": "vs",
+        "path": "./themes/bun-bakery-color-theme.json"
+      },
+      {
+        "id": "Courier Orange",
+        "label": "Courier Orange",
+        "uiTheme": "vs-dark",
+        "path": "./themes/courier-orange-color-theme.json"
+      },
+      {
+        "id": "Edge Orange Light",
+        "label": "Edge Orange Light",
+        "uiTheme": "vs",
+        "path": "./themes/edge-orange-light-color-theme.json"
+      },
+      {
+        "id": "Ember Store",
+        "label": "Ember Store",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-store-color-theme.json"
+      },
+      {
+        "id": "Emerald Base",
+        "label": "Emerald Base",
+        "uiTheme": "vs-dark",
+        "path": "./themes/emerald-base-color-theme.json"
+      },
+      {
+        "id": "Five Swatch",
+        "label": "Five Swatch",
+        "uiTheme": "vs-dark",
+        "path": "./themes/five-swatch-color-theme.json"
+      },
+      {
+        "id": "Geist Paper",
+        "label": "Geist Paper",
+        "uiTheme": "vs",
+        "path": "./themes/geist-paper-color-theme.json"
+      },
+      {
+        "id": "Glitch Purple",
+        "label": "Glitch Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/glitch-purple-color-theme.json"
+      },
+      {
+        "id": "Harbor Blue",
+        "label": "Harbor Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/harbor-blue-color-theme.json"
+      },
+      {
+        "id": "Leaf Atlas",
+        "label": "Leaf Atlas",
+        "uiTheme": "vs-dark",
+        "path": "./themes/leaf-atlas-color-theme.json"
+      },
+      {
+        "id": "Market Green Light",
+        "label": "Market Green Light",
+        "uiTheme": "vs",
+        "path": "./themes/market-green-light-color-theme.json"
+      },
+      {
+        "id": "Monochrome Mail",
+        "label": "Monochrome Mail",
+        "uiTheme": "vs-dark",
+        "path": "./themes/monochrome-mail-color-theme.json"
+      },
+      {
+        "id": "Quiet Page",
+        "label": "Quiet Page",
+        "uiTheme": "vs",
+        "path": "./themes/quiet-page-color-theme.json"
+      },
+      {
+        "id": "Shield Ember",
+        "label": "Shield Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shield-ember-color-theme.json"
+      },
+      {
+        "id": "Signal Red",
+        "label": "Signal Red",
+        "uiTheme": "vs-dark",
+        "path": "./themes/signal-red-color-theme.json"
+      },
+      {
+        "id": "Teal Deploy",
+        "label": "Teal Deploy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/teal-deploy-color-theme.json"
+      },
+      {
+        "id": "Xenon Search Light",
+        "label": "Xenon Search Light",
+        "uiTheme": "vs",
+        "path": "./themes/xenon-search-light-color-theme.json"
+      }
+    ]
+  }
+}
