@@ -1,0 +1,40 @@
+{
+  "name": "Signal Red",
+  "type": "dark",
+  "inspiredBy": "Twilio",
+  "ui": {
+    "background": "#121C2D",
+    "sidebar": "#0D1526",
+    "activityBar": "#0A101E",
+    "titleBar": "#0A101E",
+    "border": "#1F2B44",
+    "foreground": "#E8ECF2",
+    "mutedForeground": "#8C99AD",
+    "lineNumber": "#475570",
+    "activeLineNumber": "#E8ECF2",
+    "currentLine": "#18243A",
+    "selection": "#F22F4647",
+    "accent": "#F22F46",
+    "activityIcon": "#66748C",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#F22F46",
+    "statusBarForeground": "#0A101E",
+    "remote": "#FFFFFF",
+    "remoteForeground": "#121C2D",
+    "listSelection": "#1C2A44",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#0D1526",
+    "onAccent": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#FF6B7D",
+    "string": "#7DD3FC",
+    "function": "#FFD08A",
+    "type": "#A5B4FC",
+    "number": "#5EEAD4",
+    "comment": "#5B6B85",
+    "property": "#D0D7E2",
+    "punctuation": "#8C99AD",
+    "variable": "#E8ECF2"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Bun Bakery",
+  "type": "light",
+  "inspiredBy": "Bun",
+  "ui": {
+    "background": "#FBF0DF",
+    "sidebar": "#F6E5CB",
+    "activityBar": "#F1DBBA",
+    "titleBar": "#F1DBBA",
+    "border": "#E8D2B0",
+    "foreground": "#3B2A1F",
+    "mutedForeground": "#7A6250",
+    "lineNumber": "#B39A80",
+    "activeLineNumber": "#3B2A1F",
+    "currentLine": "#F7E8D0",
+    "selection": "#F472B645",
+    "accent": "#F472B6",
+    "activityIcon": "#A3876C",
+    "activityIconActive": "#3B2A1F",
+    "statusBar": "#F472B6",
+    "statusBarForeground": "#3B1A2A",
+    "remote": "#3B2A1F",
+    "remoteForeground": "#FBF0DF",
+    "listSelection": "#F0D6B0",
+    "listSelectionForeground": "#3B2A1F",
+    "inactiveTab": "#F6E5CB",
+    "onAccent": "#3B1A2A"
+  },
+  "syntax": {
+    "keyword": "#B8226F",
+    "string": "#556F1A",
+    "function": "#A1470F",
+    "type": "#7C4DBD",
+    "number": "#0F6F6F",
+    "comment": "#8F7962",
+    "property": "#3B2A1F",
+    "punctuation": "#7A6250",
+    "variable": "#3B2A1F"
+  }
+}

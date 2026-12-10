@@ -1,0 +1,42 @@
+{
+  "name": "Monochrome Mail",
+  "type": "dark",
+  "inspiredBy": "Resend",
+  "ui": {
+    "background": "#000000",
+    "sidebar": "#0A0A0A",
+    "activityBar": "#000000",
+    "titleBar": "#000000",
+    "border": "#1F1F1F",
+    "foreground": "#F0F0F0",
+    "mutedForeground": "#8F8F8F",
+    "lineNumber": "#3D3D3D",
+    "activeLineNumber": "#F0F0F0",
+    "currentLine": "#0F0F0F",
+    "selection": "#FFFFFF2E",
+    "accent": "#FFFFFF",
+    "activityIcon": "#5F5F5F",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#000000",
+    "statusBarForeground": "#A1A1A1",
+    "remote": "#FFFFFF",
+    "remoteForeground": "#000000",
+    "listSelection": "#1A1A1A",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#0A0A0A",
+    "onAccent": "#000000",
+    "statusBarBorder": "#1F1F1F"
+  },
+  "syntax": {
+    "keyword": "#FFFFFF",
+    "string": "#A8A8A8",
+    "function": "#E2E2E2",
+    "type": "#FFFFFF",
+    "number": "#C8C8C8",
+    "comment": "#5C5C5C",
+    "property": "#8F8F8F",
+    "punctuation": "#6E6E6E",
+    "variable": "#F0F0F0"
+  },
+  "monochrome": true
+}

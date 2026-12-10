@@ -1,0 +1,41 @@
+{
+  "name": "Shield Ember",
+  "type": "dark",
+  "inspiredBy": "Auth0",
+  "ui": {
+    "background": "#111113",
+    "sidebar": "#0B0B0C",
+    "activityBar": "#000000",
+    "titleBar": "#000000",
+    "border": "#26262A",
+    "foreground": "#ECECEE",
+    "mutedForeground": "#9A9AA2",
+    "lineNumber": "#4E4E56",
+    "activeLineNumber": "#ECECEE",
+    "currentLine": "#1A1A1D",
+    "selection": "#EB542440",
+    "accent": "#EB5424",
+    "activityIcon": "#6E6E76",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#000000",
+    "statusBarForeground": "#C9C9CF",
+    "remote": "#EB5424",
+    "remoteForeground": "#000000",
+    "listSelection": "#232327",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#0B0B0C",
+    "onAccent": "#0D0D0D",
+    "statusBarBorder": "#26262A"
+  },
+  "syntax": {
+    "keyword": "#FF7A50",
+    "string": "#B8B5FF",
+    "function": "#FFB38A",
+    "type": "#7DD3C0",
+    "number": "#FFD166",
+    "comment": "#66666F",
+    "property": "#D4D4D8",
+    "punctuation": "#8A8A93",
+    "variable": "#ECECEE"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Courier Orange",
+  "type": "dark",
+  "inspiredBy": "Postman",
+  "ui": {
+    "background": "#262626",
+    "sidebar": "#1E1E1E",
+    "activityBar": "#191919",
+    "titleBar": "#191919",
+    "border": "#363636",
+    "foreground": "#E6E6E6",
+    "mutedForeground": "#A6A6A6",
+    "lineNumber": "#5A5A5A",
+    "activeLineNumber": "#E6E6E6",
+    "currentLine": "#2E2E2E",
+    "selection": "#FF6C3740",
+    "accent": "#FF6C37",
+    "activityIcon": "#7E7E7E",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#FF6C37",
+    "statusBarForeground": "#1A1A1A",
+    "remote": "#0CBB52",
+    "remoteForeground": "#0D0D0D",
+    "listSelection": "#333333",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#1E1E1E",
+    "onAccent": "#0D0D0D"
+  },
+  "syntax": {
+    "keyword": "#FF8C5A",
+    "string": "#6BDD9A",
+    "function": "#FFC94D",
+    "type": "#74AEF6",
+    "number": "#C79BFF",
+    "comment": "#707070",
+    "property": "#DADADA",
+    "punctuation": "#9A9A9A",
+    "variable": "#E6E6E6"
+  }
+}

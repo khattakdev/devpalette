@@ -1,0 +1,41 @@
+{
+  "name": "Quiet Page",
+  "type": "light",
+  "inspiredBy": "Notion",
+  "ui": {
+    "background": "#FFFFFF",
+    "sidebar": "#F7F7F5",
+    "activityBar": "#F7F7F5",
+    "titleBar": "#F7F7F5",
+    "border": "#E9E9E7",
+    "foreground": "#37352F",
+    "mutedForeground": "#6E6D6A",
+    "lineNumber": "#B4B4B0",
+    "activeLineNumber": "#37352F",
+    "currentLine": "#FBFBFA",
+    "selection": "#2383E233",
+    "accent": "#2383E2",
+    "activityIcon": "#91918E",
+    "activityIconActive": "#37352F",
+    "statusBar": "#F7F7F5",
+    "statusBarForeground": "#5F5E5B",
+    "remote": "#37352F",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#EFEFED",
+    "listSelectionForeground": "#37352F",
+    "inactiveTab": "#F7F7F5",
+    "onAccent": "#FFFFFF",
+    "statusBarBorder": "#E9E9E7"
+  },
+  "syntax": {
+    "keyword": "#8A5DAB",
+    "string": "#448361",
+    "function": "#2F75A0",
+    "type": "#B25E0B",
+    "number": "#B8447F",
+    "comment": "#8A8985",
+    "property": "#37352F",
+    "punctuation": "#787774",
+    "variable": "#37352F"
+  }
+}

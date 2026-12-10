@@ -1,0 +1,40 @@
+{
+  "name": "Teal Deploy",
+  "type": "dark",
+  "inspiredBy": "Netlify",
+  "ui": {
+    "background": "#0D2A33",
+    "sidebar": "#0A222A",
+    "activityBar": "#071A20",
+    "titleBar": "#071A20",
+    "border": "#1D4350",
+    "foreground": "#E6F1F2",
+    "mutedForeground": "#8FA9B0",
+    "lineNumber": "#41606A",
+    "activeLineNumber": "#E6F1F2",
+    "currentLine": "#12333D",
+    "selection": "#00C7B745",
+    "accent": "#00C7B7",
+    "activityIcon": "#58767F",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#014847",
+    "statusBarForeground": "#E6F1F2",
+    "remote": "#00C7B7",
+    "remoteForeground": "#0E1E25",
+    "listSelection": "#164150",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#0A222A",
+    "onAccent": "#0E1E25"
+  },
+  "syntax": {
+    "keyword": "#32E6E2",
+    "string": "#FF9E8A",
+    "function": "#A8B5FF",
+    "type": "#C3A6FF",
+    "number": "#F5C26B",
+    "comment": "#567680",
+    "property": "#C7DADD",
+    "punctuation": "#8FA9B0",
+    "variable": "#E6F1F2"
+  }
+}

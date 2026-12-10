@@ -1,0 +1,40 @@
+{
+  "name": "Blurple Night",
+  "type": "dark",
+  "inspiredBy": "Stripe",
+  "ui": {
+    "background": "#0A2540",
+    "sidebar": "#081D33",
+    "activityBar": "#061727",
+    "titleBar": "#061727",
+    "border": "#163A63",
+    "foreground": "#E3E8EE",
+    "mutedForeground": "#8898AA",
+    "lineNumber": "#46638A",
+    "activeLineNumber": "#E3E8EE",
+    "currentLine": "#0F2E50",
+    "selection": "#635BFF59",
+    "accent": "#635BFF",
+    "activityIcon": "#6E86A6",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#635BFF",
+    "statusBarForeground": "#FFFFFF",
+    "remote": "#00D4FF",
+    "remoteForeground": "#0A2540",
+    "listSelection": "#163A63",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#081D33",
+    "onAccent": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#A8A3FF",
+    "string": "#80E9FF",
+    "function": "#FFD27A",
+    "type": "#FF8FC0",
+    "number": "#7EE8A5",
+    "comment": "#5A7394",
+    "property": "#D6DDE6",
+    "punctuation": "#8898AA",
+    "variable": "#E3E8EE"
+  }
+}

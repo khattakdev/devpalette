@@ -1,0 +1,40 @@
+{
+  "name": "Glitch Purple",
+  "type": "dark",
+  "inspiredBy": "Sentry",
+  "ui": {
+    "background": "#1D1127",
+    "sidebar": "#170D20",
+    "activityBar": "#120A19",
+    "titleBar": "#120A19",
+    "border": "#33213F",
+    "foreground": "#EBE6EF",
+    "mutedForeground": "#A891B9",
+    "lineNumber": "#5E4974",
+    "activeLineNumber": "#EBE6EF",
+    "currentLine": "#271834",
+    "selection": "#6C5FC759",
+    "accent": "#E1567C",
+    "activityIcon": "#7D6891",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#362D59",
+    "statusBarForeground": "#EBE6EF",
+    "remote": "#E1567C",
+    "remoteForeground": "#1D1127",
+    "listSelection": "#2E1E3D",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#170D20",
+    "onAccent": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#F06B91",
+    "string": "#F2C14E",
+    "function": "#A99BFF",
+    "type": "#5DD3A7",
+    "number": "#FF9B5C",
+    "comment": "#776290",
+    "property": "#D7CDE2",
+    "punctuation": "#9E86B0",
+    "variable": "#EBE6EF"
+  }
+}

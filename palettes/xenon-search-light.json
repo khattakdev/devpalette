@@ -1,0 +1,41 @@
+{
+  "name": "Xenon Search Light",
+  "type": "light",
+  "inspiredBy": "Algolia",
+  "ui": {
+    "background": "#F7F7FB",
+    "sidebar": "#ECEDF5",
+    "activityBar": "#21243D",
+    "titleBar": "#ECEDF5",
+    "border": "#D6D8E7",
+    "foreground": "#21243D",
+    "mutedForeground": "#545894",
+    "lineNumber": "#8E91B8",
+    "activeLineNumber": "#21243D",
+    "currentLine": "#ECEDF8",
+    "selection": "#003DFF2E",
+    "accent": "#003DFF",
+    "activityIcon": "#9DA1C7",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#003DFF",
+    "statusBarForeground": "#FFFFFF",
+    "remote": "#21243D",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#DCE1FF",
+    "listSelectionForeground": "#21243D",
+    "inactiveTab": "#ECEDF5",
+    "onAccent": "#FFFFFF",
+    "activityBarIndicator": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#003DFF",
+    "string": "#0B7A55",
+    "function": "#7A2CD6",
+    "type": "#B3460B",
+    "number": "#C2185B",
+    "comment": "#6E7299",
+    "property": "#21243D",
+    "punctuation": "#545894",
+    "variable": "#21243D"
+  }
+}

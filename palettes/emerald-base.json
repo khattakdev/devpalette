@@ -1,0 +1,40 @@
+{
+  "name": "Emerald Base",
+  "type": "dark",
+  "inspiredBy": "Supabase",
+  "ui": {
+    "background": "#1C1C1C",
+    "sidebar": "#171717",
+    "activityBar": "#121212",
+    "titleBar": "#121212",
+    "border": "#2E2E2E",
+    "foreground": "#EDEDED",
+    "mutedForeground": "#A0A0A0",
+    "lineNumber": "#555555",
+    "activeLineNumber": "#EDEDED",
+    "currentLine": "#242424",
+    "selection": "#3ECF8E40",
+    "accent": "#3ECF8E",
+    "activityIcon": "#7A7A7A",
+    "activityIconActive": "#EDEDED",
+    "statusBar": "#3ECF8E",
+    "statusBarForeground": "#0B2318",
+    "remote": "#1F7A55",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#2A2A2A",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#171717",
+    "onAccent": "#0D0D0D"
+  },
+  "syntax": {
+    "keyword": "#3ECF8E",
+    "string": "#E8C17A",
+    "function": "#8FD3FF",
+    "type": "#6EE7B7",
+    "number": "#F5A08B",
+    "comment": "#6B6B6B",
+    "property": "#CFCFCF",
+    "punctuation": "#8F8F8F",
+    "variable": "#EDEDED"
+  }
+}

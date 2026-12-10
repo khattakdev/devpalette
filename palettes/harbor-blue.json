@@ -1,0 +1,40 @@
+{
+  "name": "Harbor Blue",
+  "type": "dark",
+  "inspiredBy": "Docker",
+  "ui": {
+    "background": "#0A1230",
+    "sidebar": "#070D26",
+    "activityBar": "#050A1F",
+    "titleBar": "#050A1F",
+    "border": "#1A2550",
+    "foreground": "#E6ECFA",
+    "mutedForeground": "#8E9BC4",
+    "lineNumber": "#3E4C7C",
+    "activeLineNumber": "#E6ECFA",
+    "currentLine": "#111B42",
+    "selection": "#1D63ED59",
+    "accent": "#1D63ED",
+    "activityIcon": "#5D6B9A",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#1D63ED",
+    "statusBarForeground": "#FFFFFF",
+    "remote": "#E5F2FC",
+    "remoteForeground": "#00084D",
+    "listSelection": "#17235A",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#070D26",
+    "onAccent": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#5C9BFF",
+    "string": "#7FE0C9",
+    "function": "#FFD479",
+    "type": "#66D4FF",
+    "number": "#FF9F7A",
+    "comment": "#56659A",
+    "property": "#C9D3EE",
+    "punctuation": "#8E9BC4",
+    "variable": "#E6ECFA"
+  }
+}

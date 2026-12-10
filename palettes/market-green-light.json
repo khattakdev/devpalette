@@ -1,0 +1,41 @@
+{
+  "name": "Market Green Light",
+  "type": "light",
+  "inspiredBy": "Shopify",
+  "ui": {
+    "background": "#FFFFFF",
+    "sidebar": "#F2F7F4",
+    "activityBar": "#004C3F",
+    "titleBar": "#F2F7F4",
+    "border": "#DDE7E1",
+    "foreground": "#1A2A24",
+    "mutedForeground": "#55675F",
+    "lineNumber": "#98A89F",
+    "activeLineNumber": "#1A2A24",
+    "currentLine": "#F2F7F4",
+    "selection": "#00806033",
+    "accent": "#008060",
+    "activityIcon": "#8FB8A8",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#008060",
+    "statusBarForeground": "#FFFFFF",
+    "remote": "#004C3F",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#D7EDE2",
+    "listSelectionForeground": "#1A2A24",
+    "inactiveTab": "#F2F7F4",
+    "onAccent": "#FFFFFF",
+    "activityBarIndicator": "#FFFFFF"
+  },
+  "syntax": {
+    "keyword": "#007A5A",
+    "string": "#9C5B00",
+    "function": "#2C6ECB",
+    "type": "#7A42C9",
+    "number": "#B42318",
+    "comment": "#6D7D75",
+    "property": "#1A2A24",
+    "punctuation": "#55675F",
+    "variable": "#1A2A24"
+  }
+}

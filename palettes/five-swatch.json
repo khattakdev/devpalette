@@ -1,0 +1,40 @@
+{
+  "name": "Five Swatch",
+  "type": "dark",
+  "inspiredBy": "Figma",
+  "ui": {
+    "background": "#2C2C2C",
+    "sidebar": "#252525",
+    "activityBar": "#1E1E1E",
+    "titleBar": "#1E1E1E",
+    "border": "#3A3A3A",
+    "foreground": "#EEEEEE",
+    "mutedForeground": "#A3A3A3",
+    "lineNumber": "#5E5E5E",
+    "activeLineNumber": "#EEEEEE",
+    "currentLine": "#333333",
+    "selection": "#0D99FF45",
+    "accent": "#0D99FF",
+    "activityIcon": "#808080",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#0D99FF",
+    "statusBarForeground": "#0B1A26",
+    "remote": "#A259FF",
+    "remoteForeground": "#000000",
+    "listSelection": "#383838",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#252525",
+    "onAccent": "#0B1A26"
+  },
+  "syntax": {
+    "keyword": "#FF7262",
+    "string": "#0ACF83",
+    "function": "#1ABCFE",
+    "type": "#B98AFF",
+    "number": "#FFB86B",
+    "comment": "#7A7A7A",
+    "property": "#E0E0E0",
+    "punctuation": "#A3A3A3",
+    "variable": "#EEEEEE"
+  }
+}

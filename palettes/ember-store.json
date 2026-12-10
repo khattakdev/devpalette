@@ -1,0 +1,40 @@
+{
+  "name": "Ember Store",
+  "type": "dark",
+  "inspiredBy": "Firebase",
+  "ui": {
+    "background": "#1B2130",
+    "sidebar": "#161B27",
+    "activityBar": "#11151F",
+    "titleBar": "#11151F",
+    "border": "#2A3243",
+    "foreground": "#ECEFF4",
+    "mutedForeground": "#9AA3B5",
+    "lineNumber": "#4C566B",
+    "activeLineNumber": "#ECEFF4",
+    "currentLine": "#222A3B",
+    "selection": "#FFCA2838",
+    "accent": "#FFCA28",
+    "activityIcon": "#6B768C",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#FFA000",
+    "statusBarForeground": "#1B2130",
+    "remote": "#FFCA28",
+    "remoteForeground": "#1B2130",
+    "listSelection": "#283147",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#161B27",
+    "onAccent": "#1B2130"
+  },
+  "syntax": {
+    "keyword": "#FF8A3D",
+    "string": "#A5D6A7",
+    "function": "#FFCA28",
+    "type": "#82B1FF",
+    "number": "#F48FB1",
+    "comment": "#66738A",
+    "property": "#D5DAE3",
+    "punctuation": "#9AA3B5",
+    "variable": "#ECEFF4"
+  }
+}

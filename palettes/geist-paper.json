@@ -1,0 +1,42 @@
+{
+  "name": "Geist Paper",
+  "type": "light",
+  "inspiredBy": "Vercel",
+  "ui": {
+    "background": "#FFFFFF",
+    "sidebar": "#FAFAFA",
+    "activityBar": "#FAFAFA",
+    "titleBar": "#FAFAFA",
+    "border": "#EAEAEA",
+    "foreground": "#171717",
+    "mutedForeground": "#666666",
+    "lineNumber": "#A8A8A8",
+    "activeLineNumber": "#171717",
+    "currentLine": "#F5F5F5",
+    "selection": "#00000021",
+    "accent": "#000000",
+    "activityIcon": "#8F8F8F",
+    "activityIconActive": "#000000",
+    "statusBar": "#FFFFFF",
+    "statusBarForeground": "#4D4D4D",
+    "remote": "#000000",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#EDEDED",
+    "listSelectionForeground": "#000000",
+    "inactiveTab": "#FAFAFA",
+    "onAccent": "#FFFFFF",
+    "statusBarBorder": "#EAEAEA"
+  },
+  "syntax": {
+    "keyword": "#000000",
+    "string": "#5E5E5E",
+    "function": "#000000",
+    "type": "#000000",
+    "number": "#575757",
+    "comment": "#7D7D7D",
+    "property": "#444444",
+    "punctuation": "#7D7D7D",
+    "variable": "#171717"
+  },
+  "monochrome": true
+}

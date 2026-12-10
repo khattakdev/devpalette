@@ -1,0 +1,40 @@
+{
+  "name": "Edge Orange Light",
+  "type": "light",
+  "inspiredBy": "Cloudflare",
+  "ui": {
+    "background": "#FFFFFF",
+    "sidebar": "#F7F7F8",
+    "activityBar": "#EFEFF1",
+    "titleBar": "#EFEFF1",
+    "border": "#E1E1E5",
+    "foreground": "#1D1F20",
+    "mutedForeground": "#5F6368",
+    "lineNumber": "#9A9DA3",
+    "activeLineNumber": "#1D1F20",
+    "currentLine": "#FFF5EB",
+    "selection": "#F3802040",
+    "accent": "#F38020",
+    "activityIcon": "#80848B",
+    "activityIconActive": "#1D1F20",
+    "statusBar": "#F38020",
+    "statusBarForeground": "#1A1A1A",
+    "remote": "#0051C3",
+    "remoteForeground": "#FFFFFF",
+    "listSelection": "#FDE3CC",
+    "listSelectionForeground": "#1D1F20",
+    "inactiveTab": "#F7F7F8",
+    "onAccent": "#0D0D0D"
+  },
+  "syntax": {
+    "keyword": "#C2410C",
+    "string": "#0B6E4F",
+    "function": "#0051C3",
+    "type": "#7C3AED",
+    "number": "#9D174D",
+    "comment": "#767B83",
+    "property": "#1D1F20",
+    "punctuation": "#5F6368",
+    "variable": "#1D1F20"
+  }
+}

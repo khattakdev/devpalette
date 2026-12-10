@@ -1,0 +1,40 @@
+{
+  "name": "Leaf Atlas",
+  "type": "dark",
+  "inspiredBy": "MongoDB",
+  "ui": {
+    "background": "#001E2B",
+    "sidebar": "#011820",
+    "activityBar": "#00111A",
+    "titleBar": "#00111A",
+    "border": "#112F3D",
+    "foreground": "#E8EDEB",
+    "mutedForeground": "#8A9A9E",
+    "lineNumber": "#3D5560",
+    "activeLineNumber": "#E8EDEB",
+    "currentLine": "#05293A",
+    "selection": "#00ED6438",
+    "accent": "#00ED64",
+    "activityIcon": "#5C7480",
+    "activityIconActive": "#FFFFFF",
+    "statusBar": "#00684A",
+    "statusBarForeground": "#FFFFFF",
+    "remote": "#00ED64",
+    "remoteForeground": "#001E2B",
+    "listSelection": "#0A3546",
+    "listSelectionForeground": "#FFFFFF",
+    "inactiveTab": "#011820",
+    "onAccent": "#0D0D0D"
+  },
+  "syntax": {
+    "keyword": "#00ED64",
+    "string": "#FFD36B",
+    "function": "#71F6BA",
+    "type": "#5AA9FF",
+    "number": "#C391FF",
+    "comment": "#5C6C75",
+    "property": "#C1CCCA",
+    "punctuation": "#889397",
+    "variable": "#E8EDEB"
+  }
+}
