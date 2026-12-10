@@ -6,7 +6,7 @@
  * themes that look too much alike, and then writes:
  *   - one full VS Code theme file per palette in ./themes
  *   - the `contributes.themes` list in package.json
- *   - the themes table in README.md
+ *   - the themes table and the preview gallery in README.md
  *
  * Usage:
  *   node scripts/build.mjs           Check the palettes and write all files.
@@ -553,7 +553,7 @@ function buildTheme(p) {
 }
 
 // ---------------------------------------------------------------------------
-// README table
+// README table and preview gallery
 // ---------------------------------------------------------------------------
 
 function themesTable(palettes) {
@@ -561,19 +561,40 @@ function themesTable(palettes) {
   return ['| Theme | Type | Inspired by |', '| --- | --- | --- |', ...rows].join('\n');
 }
 
+// Two themes per row. Markdown has no grid, so this uses an HTML table.
+function previewGallery(palettes) {
+  const cell = (p) => [
+    '    <td width="50%">',
+    `      <strong>${p.name}</strong><br>`,
+    `      <img src="images/${p.slug}.png" alt="Preview of the ${p.name} theme" width="100%">`,
+    '    </td>',
+  ].join('\n');
+  const rows = [];
+  for (let i = 0; i < palettes.length; i += 2) {
+    const cells = palettes.slice(i, i + 2).map(cell);
+    rows.push(`  <tr>\n${cells.join('\n')}\n  </tr>`);
+  }
+  return `<table>\n${rows.join('\n')}\n</table>`;
+}
+
+function replaceBetween(text, name, content) {
+  const start = `<!-- ${name}:start -->`;
+  const end = `<!-- ${name}:end -->`;
+  const from = text.indexOf(start);
+  const to = text.indexOf(end);
+  if (from === -1 || to === -1) {
+    console.warn(`README.md has no ${name} markers; skipped.`);
+    return text;
+  }
+  return `${text.slice(0, from + start.length)}\n${content}\n${text.slice(to)}`;
+}
+
 async function updateReadme(palettes) {
   const file = path.join(ROOT, 'README.md');
-  const readme = await readFile(file, 'utf8');
-  const start = '<!-- themes:start -->';
-  const end = '<!-- themes:end -->';
-  const from = readme.indexOf(start);
-  const to = readme.indexOf(end);
-  if (from === -1 || to === -1) {
-    console.warn('README.md has no themes markers; skipped the table.');
-    return;
-  }
-  const next = `${readme.slice(0, from + start.length)}\n${themesTable(palettes)}\n${readme.slice(to)}`;
-  await writeFile(file, next);
+  let readme = await readFile(file, 'utf8');
+  readme = replaceBetween(readme, 'themes', themesTable(palettes));
+  readme = replaceBetween(readme, 'previews', previewGallery(palettes));
+  await writeFile(file, readme);
 }
 
 // ---------------------------------------------------------------------------

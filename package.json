@@ -36,6 +36,7 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check",
     "lint": "eslint . --max-warnings 0",
+    "screenshots": "node scripts/screenshots.mjs",
     "package": "npm run build && vsce package"
   },
   "devDependencies": {
